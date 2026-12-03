@@ -28,8 +28,8 @@ description: "耶稣说：“你回去罢！照你的信心，给你成全了。
 
 继续阅读：
 
+- [百夫长的仆人：只要你说一句话 — Matthew 8:5-13](https://jonathanmccallum-zh.pages.dev/2026/11/24/the-centurions-servant/)
 - [迦南妇人：狗也吃主人桌子上掉下来的碎渣儿](https://jonathanmccallum-zh.pages.dev/2026/11/24/the-canaanite-woman/)
 - [仆人的王 — 他洗了门徒的脚](https://jonathanmccallum-zh.pages.dev/2026/11/24/the-servant-king/)
 - [不饶恕人的仆人：蒙了大赦免，却不肯赦免小债](https://jonathanmccallum-zh.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [从房顶缒下来的瘫子：他们把他缒下来](https://jonathanmccallum-zh.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [长大麻风的得洁净：我肯](https://jonathanmccallum-zh.pages.dev/2026/11/24/the-leper-healed/)
